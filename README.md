@@ -28,19 +28,19 @@
 
 ### 🌟 Selected Projects
 
-#### 🏺 [KEMET — Voice-to-Booking AI Assistant](https://github.com/minasamy01)
+#### 🏺 [KEMET — Voice-to-Booking AI Assistant](https://github.com/minasamy01/Kemet-AI-Voice-tourism-Assistant)
 *Voice-first conversational AI system for Egyptian tourism.*
 - **Core:** End-to-end pipeline (Voice → Whisper → LLM Reasoning → Structured Retrieval → Action).
 - **Impact:** Automated hotel bookings via natural speech with autonomous email confirmation.
 - `Python` `Whisper` `LLMs` `REST-API`
 
-#### 📄 [HR AI Assistant — Layout-Aware RAG](https://github.com/minasamy01)
+#### 📄 [HR AI Assistant — Layout-Aware RAG](https://github.com/minasamy01/HR-AI-Assistant-CV-Screening)
 *Advanced recruitment assistant using structural document understanding.*
 - **Core:** Layout-aware PDF parsing + FAISS HNSW indexing + Multi-query retrieval.
 - **Innovation:** Injected font hierarchy metadata into chunks for better context awareness in CV analysis.
 - `RAG` `Vector-Search` `Document-Intelligence` `Bilingual`
 
-#### 📊 [SQL Chatbot — NL to PostgreSQL](https://github.com/minasamy01)
+#### 📊 [SQL Chatbot — NL to PostgreSQL](https://github.com/minasamy01/SQL-Chatbot-AI-Powered-Database-Analyst)
 *Natural language interface for complex database analytics.*
 - **Core:** Dynamic schema introspection + Few-shot injection for complex joins.
 - **Safety:** Implemented a read-only validation layer to ensure secure query execution.
